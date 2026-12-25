@@ -1,0 +1,24 @@
+{
+ "versi": 1,
+ "kasAwal": {},
+ "tutup": {},
+ "catatan": [],
+ "utang": [],
+ "fav": {
+  "masuk": [
+   "GRABCAR",
+   "GOCAR",
+   "Indrive",
+   "Maxim",
+   "Lalamove",
+   "Offline",
+   "Tips",
+   "Lain lain"
+  ],
+  "keluar": [
+   "Jajan",
+   "Pengeluaran Lain"
+  ]
+ },
+ "foto": {}
+}
