@@ -3,7 +3,7 @@
 Buku kas harian super cepat untuk warung. Bukan aplikasi kasir lengkap — cukup catat uang masuk & keluar pakai numpad besar, lalu lihat **untung hari ini** langsung. Jalan di browser HP/laptop, tanpa server, tanpa daftar akun.
 
 ## Fitur
-- Catat penjualan (uang masuk) dan modal/belanja stok (uang keluar) dengan numpad besar + tombol cepat +2rb/+5rb/+10rb/+50rb
+- Catat penjualan (uang masuk) dan modal/belanja stok (uang keluar) dengan numpad besar + tombol cepat +16rb/+20rb/+15rb/+90rb
 - Tombol barang yang sering dicatat (bisa diatur)
 - Kartu "Untung hari ini": hijau kalau untung, merah kalau rugi
 - Kas awal, kas akhir seharusnya, dan "Tutup kas" untuk cek selisih laci
